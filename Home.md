@@ -14,4 +14,39 @@ In the HTML task, i have created an html file with some paragraphs, headings, un
 
 ![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/html4.png)
 
+### OUTPUT:
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/htmloutput1.png)
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/htmloutput2.png)
+
+### CSS Task1:
+
+I have added the notification icon and image in the corner of the page and recently opened tags to the google search page
+
+
+HTml File:
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css1task1.png)
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css2task1.png)
+
+CSS File
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css1style1.png)
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css2s1.png)
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css3s1.png)
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/Screenshot%20(106).png)
+
+### Output:
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css_task1output.png)
+
+
+
+
+
 
