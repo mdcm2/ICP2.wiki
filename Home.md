@@ -45,6 +45,22 @@ CSS File
 
 ![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css_task1output.png)
 
+### CSS_Task2
+
+I have performed a task to display a grid of colors.
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/csstask2.png)
+
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/cssstyle2.png)
+
+### Output:
+
+![](https://github.com/mdcm2/ICP2/blob/45cd7d834d7a4290f6cd015d988c2ca00d5f6cbe/Documentation/css_task2output.png)
+
+
+
+
 
 
 
